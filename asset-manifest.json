@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/Resort-Management/static/css/main.660dfc6f.css",
-    "main.js": "/Resort-Management/static/js/main.d4e1837e.js",
-    "static/js/453.aff4becb.chunk.js": "/Resort-Management/static/js/453.aff4becb.chunk.js",
-    "index.html": "/Resort-Management/index.html",
-    "main.660dfc6f.css.map": "/Resort-Management/static/css/main.660dfc6f.css.map",
-    "main.d4e1837e.js.map": "/Resort-Management/static/js/main.d4e1837e.js.map",
-    "453.aff4becb.chunk.js.map": "/Resort-Management/static/js/453.aff4becb.chunk.js.map"
+    "main.css": "/Resort_Management/static/css/main.660dfc6f.css",
+    "main.js": "/Resort_Management/static/js/main.9fa8d922.js",
+    "static/js/453.aff4becb.chunk.js": "/Resort_Management/static/js/453.aff4becb.chunk.js",
+    "index.html": "/Resort_Management/index.html",
+    "main.660dfc6f.css.map": "/Resort_Management/static/css/main.660dfc6f.css.map",
+    "main.9fa8d922.js.map": "/Resort_Management/static/js/main.9fa8d922.js.map",
+    "453.aff4becb.chunk.js.map": "/Resort_Management/static/js/453.aff4becb.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.660dfc6f.css",
-    "static/js/main.d4e1837e.js"
+    "static/js/main.9fa8d922.js"
   ]
 }
